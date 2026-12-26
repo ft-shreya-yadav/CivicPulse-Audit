@@ -1,0 +1,275 @@
+/* CivicPulse Audit — Custom Civic-Tech Styling (Navy + Teal) */
+
+/* Global comfortable content padding & typography */
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+    max-width: 1280px;
+}
+
+/* Header banner */
+.cp-hero {
+    background: linear-gradient(120deg, #142438 0%, #0D7377 100%);
+    color: #FFFFFF;
+    padding: 1.25rem 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1.15rem;
+    box-shadow: 0 2px 10px rgba(20, 36, 56, 0.12);
+}
+.cp-hero h1 {
+    margin: 0;
+    font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: -0.3px;
+    line-height: 1.2;
+}
+.cp-hero p {
+    margin: 0.3rem 0 0 0;
+    font-size: 0.94rem;
+    color: #D9F0F0;
+    line-height: 1.4;
+}
+
+/* Responsive CSS KPI grids */
+.cp-kpi-grid-5 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+.cp-kpi-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+
+/* KPI card styling */
+.cp-kpi-card {
+    background: #FFFFFF;
+    border: 1px solid #DDE5EE;
+    border-top: 4px solid #0D7377;
+    border-radius: 8px;
+    padding: 0.95rem 1.05rem;
+    box-shadow: 0 1px 4px rgba(20, 36, 56, 0.05);
+    margin-bottom: 0.75rem;
+    height: 100%;
+    min-height: 108px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+.cp-kpi-grid-5 .cp-kpi-card,
+.cp-kpi-grid-4 .cp-kpi-card {
+    margin-bottom: 0;
+}
+.cp-kpi-card.warn {
+    border-top-color: #DC2626;
+}
+.cp-kpi-card.amber {
+    border-top-color: #D97706;
+}
+.cp-kpi-card.navy {
+    border-top-color: #142438;
+}
+.cp-kpi-label {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.45px;
+    color: #5B6E84;
+    margin-bottom: 0.35rem;
+    line-height: 1.25;
+}
+.cp-kpi-value {
+    font-size: clamp(1.25rem, 1.65vw, 1.6rem);
+    font-weight: 700;
+    color: #142438;
+    line-height: 1.15;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+.cp-kpi-sub {
+    font-size: 0.75rem;
+    color: #64748B;
+    margin-top: 0.3rem;
+    line-height: 1.3;
+}
+
+/* Section headers */
+.cp-section-title {
+    font-size: 1.06rem;
+    font-weight: 700;
+    color: #142438;
+    border-left: 4px solid #0D7377;
+    padding-left: 0.65rem;
+    margin: 1.1rem 0 0.65rem 0;
+    line-height: 1.3;
+}
+
+/* Source composition bar */
+.cp-source-bar {
+    background: #FFFFFF;
+    border: 1px solid #DDE5EE;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-size: 0.85rem;
+    color: #142438;
+    margin-bottom: 0.95rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem 1.25rem;
+    align-items: center;
+}
+.cp-source-total {
+    margin-left: auto;
+    color: #5B6E84;
+    white-space: nowrap;
+}
+.cp-pill {
+    display: inline-block;
+    padding: 0.16rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.cp-pill-synth { background: #E0F2FE; color: #0369A1; }
+.cp-pill-manual { background: #DCFCE7; color: #047857; }
+.cp-pill-import { background: #FEF3C7; color: #B45309; }
+
+/* Status & priority badges */
+.cp-badge {
+    display: inline-block;
+    padding: 0.18rem 0.62rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.cp-badge-open { background: #DBEAFE; color: #1D4ED8; }
+.cp-badge-progress { background: #FEF3C7; color: #B45309; }
+.cp-badge-resolved { background: #DCFCE7; color: #047857; }
+.cp-badge-closed { background: #E2E8F0; color: #334155; }
+.cp-badge-critical { background: #FEE2E2; color: #B91C1C; }
+.cp-badge-high { background: #FFEDD5; color: #C2410C; }
+
+/* Sidebar branding with inline SVG monogram */
+.cp-sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 2px solid #0D7377;
+}
+.cp-brand-mark {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cp-brand-text h2 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: #142438;
+    font-weight: 800;
+    line-height: 1.15;
+    white-space: nowrap;
+}
+.cp-brand-text span {
+    display: block;
+    font-size: 0.72rem;
+    color: #0D7377;
+    font-weight: 600;
+    margin-top: 0.12rem;
+    line-height: 1.25;
+}
+.cp-sidebar-meta {
+    background: #F4F7FA;
+    border: 1px solid #DDE5EE;
+    border-radius: 8px;
+    padding: 0.7rem 0.85rem;
+    font-size: 0.79rem;
+    color: #334155;
+    line-height: 1.55;
+}
+
+/* Info / detail cards with responsive inner grids */
+.cp-detail-card {
+    background: #FFFFFF;
+    border: 1px solid #DDE5EE;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.85rem;
+}
+.cp-detail-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
+    font-size: 0.9rem;
+}
+.cp-detail-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.8rem;
+    font-size: 0.9rem;
+}
+
+/* Keep buttons crisp on desktop without forcing horizontal overflow on narrow panes */
+div.stButton > button,
+div.stDownloadButton > button,
+div.stFormSubmitButton > button {
+    min-height: 2.5rem;
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+    font-weight: 600;
+    line-height: 1.25;
+}
+@media (min-width: 1120px) {
+    div.stButton > button,
+    div.stDownloadButton > button,
+    div.stFormSubmitButton > button {
+        white-space: nowrap;
+    }
+}
+
+/* Prevent long inline code or required-column captions from widening narrow panes */
+[data-testid="stCaptionContainer"] code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.block-container {
+    overflow-x: clip;
+}
+
+/* Narrower viewport refinements */
+@media (max-width: 960px) {
+    .block-container {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+    .cp-hero {
+        padding: 1rem 1.15rem;
+    }
+    .cp-detail-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .cp-detail-grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .cp-source-total {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .cp-detail-grid-4,
+    .cp-detail-grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
